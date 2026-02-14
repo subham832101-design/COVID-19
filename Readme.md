@@ -1,19 +1,23 @@
-<h1>Covid 19 Awareness Website</h1>
+COVID-19 Awareness Website (frontend-focused project)
 
+A responsive COVID-19 awareness website built using HTML5, CSS3, and JavaScript.
+The website provides information about COVID-19, latest news, and different sections to educate users. It also includes a payment gateway integration using Razorpay for donations or support.
 
-<h2>Tech stacks used</h2>
-<ul>
-<li>Html5</li>
-<li>Css</li>
-<li>Javascript</li>
-</ul>
-<h3>Payment Gateway Integration:Razorpay</h3>
+🔧 Tech Stack
 
-<p>This is a covid 19 website which has diffrenet sections.This is made using only html,css,javascript.
-You can find various Informations and news.
-</p>
+Frontend: HTML5, CSS3, JavaScript
 
+Payment Gateway: Razorpay
 
-![Screenshot 1](https://user-images.githubusercontent.com/72568715/125443620-4e60bcde-c2d3-42cc-ad40-279d59ecd7ea.PNG)
+📌 Project Overview
 
-![Screenshot 2](https://user-images.githubusercontent.com/72568715/125443725-4c1bbcb4-46f5-4518-b29a-60ea750ecd2b.PNG)
+This project aims to raise awareness about COVID-19.
+The website includes:
+
+Multiple informative sections about COVID-19
+
+Latest news and updates
+
+Interactive features built with JavaScript
+
+Payment integration using Razorpay
